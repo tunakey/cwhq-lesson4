@@ -1,0 +1,10 @@
+body{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'sans-serif';
+    background-color: wheat;
+}
+
+h1{
+    font-size: 200%;
+    margin-top: 20px;
+}
